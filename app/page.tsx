@@ -33,6 +33,11 @@ export default function Home() {
               ))}
             </div>
 
+            {/* Passion Section */}
+            <div className="p-4 rounded-lg bg-primary/5 border border-primary/20 italic text-muted-foreground whitespace-pre-line">
+              {t.home.passion}
+            </div>
+
             {/* Skills Section */}
             <div className="space-y-6 pt-8 border-t border-border/50">
               <div className="flex items-center gap-3">
@@ -72,10 +77,6 @@ export default function Home() {
                   </p>
                 </div>
               </div>
-            </div>
-
-            <div className="p-4 rounded-lg bg-primary/5 border border-primary/20 italic text-muted-foreground whitespace-pre-line">
-              {t.home.passion}
             </div>
 
             {/* CTA Link */}
